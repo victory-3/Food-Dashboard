@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css/home.css">
+    <title>Foodies / Dashboard</title>
+</head>
+<body>
+    <section class="small-body1 small-body">
+        <div class="small-body1-container">
+            <div class="sidebar-container sb1-container">
+                
+            </div>
+            <div class="normal-container sb1-container">
+                <div class="normal-holder">
+                    <div class="foodies-logo"><img src="Foodimages/45.jpg.png" alt="" style="width: 40px; height: 40px;"></div>
+                    <div class="pages-buttons">
+                        <div class="home-btn p-button" onclick="showHome()">
+                            <div><img src="Foodimages/home.jpg.png" alt="" style="width: 25px; height: 25px;"></div>
+                            <div><p>Home</p></div>
+                        </div>
+                        <div class="menu-btn p-button" onclick="showMenu()">
+                            <div><img src="Foodimages/49 menu (5).png" alt="" style="width: 25px; height: 25px;"></div>
+                            <div><p>Menu</p></div>
+                        </div>
+                        <div class="order-btn p-button" onclick="showOrder()">
+                            <div><img src="Foodimages/54 bell.png" alt="" style="width: 25px; height: 25px;"></div>
+                            <div><p>Order</p></div>
+                        </div>
+                        <div class="restaurant-btn p-button" onclick="showRestaurant()">
+                            <div><img src="Foodimages/50 dinner-table.png" alt="" style="width: 25px; height: 25px;"></div>
+                            <div><p>Spot</p></div>
+                        </div>
+                        <div class="customer-btn p-button" onclick="showCustomer()">
+                            <div><img src="Foodimages/customer.png.png" alt="" style="width: 25px; height: 25px;"></div>
+                            <div><p>Clients</p></div>
+                        </div>
+                        <div class="settings-btn p-button" onclick="showSettings()">
+                            <div><img src="Foodimages/52 settings (1).png" alt="" style="width: 25px; height: 25px;"></div>
+                            <div><p>Setup</p></div>
+                        </div>
+                    </div>
+                    <div class="logout-btn" onclick="LogOut()">
+                        <div><img src="Foodimages/46 logout.png" alt="" style="width: 25px; height: 23px;"></div>
+                        <div><p>Log out</p></div>
+                    </div>
+                </div>
+                <div class="cancel-click"><a href="#" onclick="hideSidebar()">&times;</a></div>
+            </div>
+        </div>
+    </section>
+    <section class="small-body2 small-body">
+        <div class="nav-box">
+            <div class="nav1">
+                <img src="Foodimages/63.jpg" alt="" style="width: 24px; height: 24px;" onclick="showSidebar()">
+                <p>Foodies</p>
+            </div>
+            <div class="nav2">
+                <img src="Foodimages/64.png" alt="" style="width: 20px; height: 20px;">
+                <input type="search" name="search" id="search" placeholder="Search today's meal">
+            </div>
+            <div class="nav3">
+                <div class="notification">
+                    <img src="Foodimages/54 bell.png" alt="" style="width: 22px; height: 22px;" class="notify-click">
+                    <div class="notify-dot"><p class="counter">0</p></div>
+                </div>
+                <div class="profile">
+                    <div class="profile-flex">
+                        <div class="male"></div>
+                        <div class="female"></div>
+                        <div class="gender-option">
+                            <div class="arrow-icon" onmousemove="showGenderOption()" onmouseout="hideGenderOption()"><img src="Foodimages/98.jpg.png" alt=""></div>
+                            <div class="gender-selection" onmousemove="showGenderOption()" onmouseout="hideGenderOption()">
+                                <div><button onclick="showMale()">Male</button></div>
+                                <div><button onclick="showFemale()">Female</button></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div><p class="all-alert">please enter your name</p></div>
+                </div>
+            </div>
+        </div>
+        <div class="body2-sections">
+            <div class="body2-section1 b2-section">
+                <div class="section1-heads">
+                    <div class="front-page heads">
+                        <div class="front-page-box">
+                            <div><p>Elevate Your Culinary</p></div>
+                            <div><p>Experience with Foodies</p></div>
+                            <div><p>Explore recipes, plan your week, and shop seamlessly.Elevate your dining experience</p></div>
+                            <div><p>effortlessly.From curated recipes to nutrition insights, we've cracked the code for a</p></div>
+                            <div><p>tasteful journey in every bite.</p></div>
+                            <div><button>Get started</button></div>
+                        </div>
+                        <div class="front-page-img">
+                            <img src="Foodimages/8.jpg.png" alt="" style="width: 212px; height: 212px;">
+                        </div>
+                    </div>
+                    <div class="notification-page heads">
+                        <div class="notification-head"><p>Items you bought</p></div>
+                        <div class="notification-grid">
+                            <div class="cloned-feeds-1 clonefeed">
+                                <div class="counter-1 number-count">
+                                    <div><p>NO of :</p></div>
+                                    <div><p>Feeds</p></div>
+                                    <div>=<p class="count-1">0</p></div>
+                                </div>
+                            </div>
+                            <div class="cloned-feeds-2 clonefeed">
+                                <div class="counter-2 number-count">
+                                    <div><p>NO of :</p></div>
+                                    <div><p>Feeds</p></div>
+                                    <div>=<p class="count-2">0</p></div>
+                                </div>
+                            </div>
+                            <div class="cloned-feeds-3 clonefeed">
+                                <div class="counter-3 number-count">
+                                    <div><p>NO of :</p></div>
+                                    <div><p>Feeds</p></div>
+                                    <div>=<p class="count-3 feeds-count">0</p></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="error-page heads">
+                        <div><p class="error-input"></p></div>
+                    </div>
+                    <div class="sushi-page heads">
+                        <div class="sushi-box1 sushi-1 sushi">
+                            <div class="sushi-img1 ss-box1">
+
+                            </div>
+                            <div class="selet1 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$10.00</div>
+                                <div><button class="btn-click-1 btn-click">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="sushi-box2 sushi-2 sushi">
+                            <div class="sushi-img2 ss-box1">
+
+                            </div>
+                            <div class="selet2 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$16.00</div>
+                                <div><button class="btn-click-2">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="sushi-box3 sushi-3 sushi">
+                            <div class="sushi-img3 ss-box1">
+
+                            </div>
+                            <div class="select3 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$8.00</div>
+                                <div><button class="btn-click-3">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="sushi-box4 sushi-4 sushi">
+                           <div class="sushi-img4 ss-box1">
+
+                            </div>
+                            <div class="select4 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$13.00</div>
+                                <div><button class="btn-click-4">Buy</button></div>
+                            </div> 
+                        </div>
+                        <div class="sushi-box5 sushi-5 sushi">
+                            <div class="sushi-img5 ss-box1">
+
+                            </div>
+                            <div class="select5 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$9.00</div>
+                                <div><button class="btn-click-5">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="sushi-box6 sushi-6 sushi">
+                            <div class="sushi-img6 ss-box1">
+
+                            </div>
+                            <div class="select6 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$15.00</div>
+                                <div><button class="btn-click-6">Buy</button></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="salad-page heads">
+                        <div class="salad-box1 sushi-1 sushi">
+                            <div class="salad-img1 ss-box1">
+
+                            </div>
+                            <div class="selet7 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$5.00</div>
+                                <div><button class="btn-click-7">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="salad-box2 sushi-2 sushi">
+                            <div class="salad-img2 ss-box1">
+
+                            </div>
+                            <div class="selet8 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$9.00</div>
+                                <div><button class="btn-click-8">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="salad-box3 sushi-3 sushi">
+                            <div class="salad-img3 ss-box1">
+
+                            </div>
+                            <div class="selet9 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$7.00</div>
+                                <div><button class="btn-click-9">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="salad-box4 sushi-4 sushi">
+                            <div class="salad-img4 ss-box1">
+
+                            </div>
+                            <div class="selet10 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$11.00</div>
+                                <div><button class="btn-click-10">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="salad-box5 sushi-5 sushi">
+                            <div class="salad-img5 ss-box1">
+
+                            </div>
+                            <div class="selet11 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$17.00</div>
+                                <div><button class="btn-click-11">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="salad-box6 sushi-6 sushi">
+                            <div class="salad-img6 ss-box1">
+
+                            </div>
+                            <div class="selet12 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$12.00</div>
+                                <div><button class="btn-click-12">Buy</button></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="meatpie-page heads">
+                        <div class="meatpie-box1 sushi-1 sushi">
+                            <div class="meatpie-img1 ss-box1">
+
+                            </div>
+                            <div class="selet13 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$18.00</div>
+                                <div><button class="btn-click-13">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="meatpie-box2 sushi-2 sushi">
+                            <div class="meatpie-img2 ss-box1">
+
+                            </div>
+                            <div class="selet14 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$12.00</div>
+                                <div><button class="btn-click-14">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="meatpie-box3 sushi-3 sushi">
+                            <div class="meatpie-img3 ss-box1">
+
+                            </div>
+                            <div class="selet15 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$8.00</div>
+                                <div><button class="btn-click-15">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="meatpie-box4 sushi-4 sushi">
+                            <div class="meatpie-img4 ss-box1">
+
+                            </div>
+                            <div class="selet16 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$11.00</div>
+                                <div><button class="btn-click-16">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="meatpie-box5 sushi-5 sushi">
+                            <div class="meatpie-img5 ss-box1">
+
+                            </div>
+                            <div class="selet17 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$11.00</div>
+                                <div><button class="btn-click-17">Buy</button></div>
+                            </div>
+                        </div>
+                        <div class="meatpie-box6 sushi-6 sushi">
+                            <div class="meatpie-img6 ss-box1">
+
+                            </div>
+                            <div class="selet18 ss-box2">
+                                <div><p>Price:</p></div>
+                                <div>$11.00</div>
+                                <div><button class="btn-click-18">Buy</button></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section1-bodys">
+                    <div class="home-page btn-pages">
+                        <div class="home-page-container1">
+                            <div class="home-box1 home-box">
+                                <div class="home-box1-child1">
+                                    <div><button>16 wed</button></div>
+                                    <div><p>Your Meal Today</p></div>
+                                </div>
+                                <div class="home-box1-child2">
+                                   <div class="inner-child2-first"><p>Meat Sushi</p></div>
+                                   <div class="inner-child2-second">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                   </div>
+                                </div>
+                                <div class="home-box1-child3">
+                                    <div class="inner-child3-first"><p>Vegetable Salad</p></div>
+                                    <div class="inner-child3-second">
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+                                </div>
+                                <div class="home-box1-child4">
+                                    <div class="inner-child4-first"><p>Meat pie</p></div>
+                                    <div class="inner-child4-second">
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+                                </div>
+                                <div class="home-box1-child5">
+                                    <div class="inner-child5-first">
+                                        <div class="inner-flex1">
+                                            <div><img src="Foodimages/reload.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>3h</p></div>
+                                        </div>
+                                        <div class="inner-flex2">
+                                            <div><img src="Foodimages/home.jpg.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>1%</p></div>
+                                        </div>
+                                    </div>
+                                    <div class="inner-child5-second"><button>Details</button></div>
+                                </div>
+                            </div>
+                            <div class="home-box2 home-box">
+                                <div class="home-box2-head"><p>Pan Cakes</p></div>
+                                <div class="home-box2-image"><img src="Foodimages/74.jpg.png" alt="" style="width: 100px; height: 100px;"></div>
+                                <div class="home-box2-footer">
+                                    <div class="box2-button"><button>See recipe</button></div>
+                                    <div class="box2-contain">
+                                        <div class="contain-flex1">
+                                            <div><img src="Foodimages/reload.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>4m</p></div>
+                                        </div>
+                                        <div class="contain-flex2">
+                                            <div><img src="Foodimages/home.jpg.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>250cal</p></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="home-box3 home-box">
+                                <div class="home-box2-head"><p>Fried Chicken</p></div>
+                                <div class="home-box2-image"><img src="Foodimages/9.jpeg.png" alt="" style="width: 100px; height: 100px;"></div>
+                                <div class="home-box2-footer">
+                                    <div class="box2-button"><button>See recipe</button></div>
+                                    <div class="box2-contain">
+                                        <div class="contain-flex1">
+                                            <div><img src="Foodimages/reload.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>4m</p></div>
+                                        </div>
+                                        <div class="contain-flex2">
+                                            <div><img src="Foodimages/home.jpg.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>250cal</p></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="home-box4 home-box">
+                                <div class="home-box2-head"><p>Pizza</p></div>
+                                <div class="home-box2-image"><img src="Foodimages/70.jpg.png" alt="" style="width: 100px; height: 100px;"></div>
+                                <div class="home-box2-footer">
+                                    <div class="box2-button"><button>See recipe</button></div>
+                                    <div class="box2-contain">
+                                        <div class="contain-flex1">
+                                            <div><img src="Foodimages/reload.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>4m</p></div>
+                                        </div>
+                                        <div class="contain-flex2">
+                                            <div><img src="Foodimages/home.jpg.png" alt="" style="width: 12px; height: 12px;"></div>
+                                            <div><p>250cal</p></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="home-page-container2">
+                            <div class="container2-box1 container2-box">
+                                <div class="inner-container1 inner-container">
+                                    <div class="inner-container-flex1">
+                                        <div class="flex-1">
+                                            <div><p>Upcoming task</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 12px; height: 12px;"></div>
+                                        </div>
+                                        <div class="flex-2">
+                                            <button>
+                                                <div><p>All tasks</p></div>
+                                                <div><img src="Foodimages/right-arrow (1).png" alt="" style="width: 16px; height: 16px;"></div>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="inner-container-body">
+                                        <div class="inner-container-items">
+                                            <div class="items-head"><p>Item</p></div>
+                                            <div class="items-body1 items-body">
+                                                <div></div>
+                                                <div><p>Avocado toast</p></div>
+                                            </div>
+                                            <div class="items-body2 items-body">
+                                                <div></div>
+                                                <div><p>Alfredo pasta</p></div>
+                                            </div>
+                                            <div class="items-body3 items-body">
+                                                <div></div>
+                                                <div><p>Quinoa Salad</p></div>
+                                            </div>
+                                            <div class="items-body4 items-body">
+                                                <div></div>
+                                                <div><p>Grilled Chicken</p></div>
+                                            </div>
+                                            <div class="items-body5 items-body">
+                                                <div></div>
+                                                <div><p>Fried Steaks</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inner-container-lists">
+                                            <div class="list-1 lists">
+                                                <div><p>Calories</p></div>
+                                                <div><p>250cal</p></div>
+                                                <div><p>400cal</p></div>
+                                                <div><p>200cal</p></div>
+                                                <div><p>250cal</p></div>
+                                                <div><p>300cal</p></div>
+                                            </div>
+                                            <div class="list-2 lists">
+                                                <div><p>Ingredients</p></div>
+                                                <div><p>Avocado, Bread, Eggs</p></div>
+                                                <div><p>Chicken, Spices, Oil</p></div>
+                                                <div><p>Alfredo, Chicken, Pasta</p></div>
+                                                <div><p>Carrot, tomato, Mints</p></div>
+                                                <div><p>Chicken, Steaks, Spice</p></div>
+                                            </div>
+                                            <div class="list-3 lists">
+                                                <div><p>Time</p></div>
+                                                <div><p>15min</p></div>
+                                                <div><p>30min</p></div>
+                                                <div><p>20min</p></div>
+                                                <div><p>15min</p></div>
+                                                <div><p>10min</p></div>
+                                            </div>
+                                            <div class="list-4 lists">
+                                                <div><p>Satus</p></div>
+                                                <div><p>In progress</p></div>
+                                                <div><p>To do</p></div>
+                                                <div><p>Cancelled</p></div>
+                                                <div><p>To do</p></div>
+                                                <div><p>In progress</p></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="inner-container2 inner-container inner-error">
+                                    <div class="inner-error-text">
+                                        <p>No Task Avaliable :</p>
+                                        <p>404 :</p>
+                                    </div>
+                                </div>
+                                <div class="inner-container3 inner-container inner-message">
+                                    <div class="inner-message-head"><p>Your shopping list / Tasks</p></div>
+                                    <div class="inner-message-box1 inner-mesg-box">
+                                        <div class="message-number1 numbers">
+                                            <div><p>1</p></div>
+                                            <div class="cloned-box1 cloned-box"></div>
+                                            <div><p class="counter-box1 counter-box">x1</p></div>
+                                        </div>
+                                        <div class="message-image">
+                                            <div><p>Plus</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 17px; height: 17px;"></div>
+                                        </div>
+                                    </div>
+                                    <div class="inner-message-box2 inner-mesg-box">
+                                        <div class="message-number2 numbers">
+                                            <div><p>1</p></div>
+                                            <div class="cloned-box2 cloned-box"></div>
+                                            <div><p class="counter-box2 counter-box">x1</p></div>
+                                        </div>
+                                        <div class="message-image">
+                                            <div><p>Plus</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 17px; height: 17px;"></div>
+                                        </div>
+                                    </div>
+                                    <div class="inner-message-box3 inner-mesg-box">
+                                        <div class="message-number3 numbers">
+                                            <div><p>1</p></div>
+                                            <div class="cloned-box3 cloned-box"></div>
+                                            <div><p class="counter-box3 counter-box">x1</p></div>
+                                        </div>
+                                        <div class="message-image">
+                                            <div><p>Plus</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 17px; height: 17px;"></div>
+                                        </div>
+                                    </div>
+                                    <div class="inner-message-box4 inner-mesg-box">
+                                        <div class="message-number4 numbers">
+                                            <div><p>1</p></div>
+                                            <div class="cloned-box4 cloned-box"></div>
+                                            <div><p class="counter-box4 counter-box">x1</p></div>
+                                        </div>
+                                        <div class="message-image">
+                                            <div><p>Plus</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 17px; height: 17px;"></div>
+                                        </div>
+                                    </div>
+                                    <div class="inner-message-box5 inner-mesg-box">
+                                        <div class="message-number5 numbers">
+                                            <div><p>1</p></div>
+                                            <div class="cloned-box5 cloned-box"></div>
+                                            <div><p class="counter-box5 counter-box">x1</p></div>
+                                        </div>
+                                        <div class="message-image">
+                                            <div><p>Plus</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 17px; height: 17px;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="container2-box2 container2-box">
+                                <div class="container2-box2-flex">
+                                    <div class="box2-flex1 box-flex">
+                                        <div class="box2-flex1-head">
+                                            <div><p>Sticky Note</p></div>
+                                            <div><img src="Foodimages/53 plus.png" alt="" style="width: 12px; height: 12px;"></div>
+                                        </div>
+                                        <div class="flex1-body">
+                                            <div class="label">
+                                                <div><p>1.</p></div>
+                                                <div><p>Try the new 'Mango Tango Smoothie' recipe for a refreshing breakfast tomorrow!</p></div>
+                                            </div>
+                                            <div class="label">
+                                                <div><p>2.</p></div>
+                                                <div><p>Incorporate at least one plant-based meal into dinner routine for a balanced diet.</p></div>
+                                            </div>
+                                            <div class="label">
+                                                <div><p>3.</p></div>
+                                                <div><p>Saute spinach with garlic for an extra burst of flavor in my favorite dishe.</p></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box2-flex2 box-flex">
+                                        <div class="flex1-body">
+                                            <div class="label">
+                                                <div><p>4.</p></div>
+                                                <div><p>Try our new 'Pineapple Tango Smoothie' recipe for a refreshing breakfast tomorrow!</p></div>
+                                            </div>
+                                            <div class="label">
+                                                <div><p>5.</p></div>
+                                                <div><p>Select at least one plant-based meal into dinner routine for well balanced diet.</p></div>
+                                            </div>
+                                            <div class="label">
+                                                <div><p>6.</p></div>
+                                                <div><p>spinach with ginger for an extra burst of flavor in your favorite dishe.</p></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="container2-box2-btns">
+                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showPrevBox()"></div>
+                                    <div><img src="Foodimages/100.jpg.png" alt="" onclick="showNextBox()"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-page btn-pages">
+                        <div class="menu-page-block">
+                            <div class="menu-head"><p>Welcome to our Delicious Menu</p></div>
+                            <div class="menu-items">
+                                <div class="menu-items-text"><p>Recommended menu for today :</p></div>
+                                <div class="menu-grid">
+                                    <div class="menuitem menu-item-1">
+                                        <div class="normal-front">
+                                            <div class="normal-front-img img-1"></div>
+                                            <div class="normal-front-flex">
+                                                <div class="normal-1">
+                                                    <div><p>Meat pie</p></div>
+                                                    <div><p>New</p></div>
+                                                </div>
+                                                <div class="normal-2" onclick="showNum1()"><img src="Foodimages/dots.png" alt="" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="slide-front slf-1">
+                                            <div class="slide-wrapper slw-1">
+                                                <div class="slide-inner-1">
+                                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showSlide1()"></div>
+                                                    <div><p>Note :</p></div>
+                                                </div>
+                                                <div class="slide-inner-2">
+                                                    <div><p>Learn how to make the best / quality meat pie recipe with 5 ingredients in just 5 minute our even less!</p></div>
+                                                </div>
+                                                <div class="slide-inner-3">
+                                                    <div class="inner-3-1"><p>Pie</p></div>
+                                                    <div class="inner-3-2">
+                                                        <div><img src="Foodimages/IMG_5893.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>220Kcal</p></div>
+                                                    </div>
+                                                    <div class="inner-3-3">
+                                                        <div><img src="Foodimages/IMG_5892.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>5min</p></div>
+                                                    </div>
+                                                </div>
+                                                <div class="slide-inner-4">
+                                                    <div class="inner-4-1">
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>Easy</p></div>
+                                                    </div>
+                                                    <div class="inner-4-2">
+                                                        <div class="inner-4-3">
+                                                            <div><img src="Foodimages/IMG_5895.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                            <div><p>21,8K</p></div>
+                                                        </div>
+                                                        <div class="inner-4-4">
+                                                            <div><img src="Foodimages/IMG_5894.PNG" alt="" style="width: 16px; height: 16px;"></div>
+                                                            <div><p>156,1K</p></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menuitem menu-item-2">
+                                        <div class="normal-front">
+                                            <div class="normal-front-img img-2"></div>
+                                            <div class="normal-front-flex">
+                                                <div class="normal-1">
+                                                    <div><p>Salad Meat pie</p></div>
+                                                    <div><p>New</p></div>
+                                                </div>
+                                                <div class="normal-2" onclick="showNum2()"><img src="Foodimages/dots.png" alt="" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="slide-front slf-2">
+                                            <div class="slide-wrapper slw-2">
+                                                <div class="slide-inner-1">
+                                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showSlide2()"></div>
+                                                    <div><p>Note :</p></div>
+                                                </div>
+                                                <div class="slide-inner-2">
+                                                    <div><p>This recipe for salad meat pie is apparently one of the best too try out, its also an heathy dinner to eat.</p></div>
+                                                </div>
+                                                <div class="slide-inner-3">
+                                                    <div class="inner-3-1"><p>Main dish</p></div>
+                                                    <div class="inner-3-2">
+                                                        <div><img src="Foodimages/IMG_5893.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>420Kcal</p></div>
+                                                    </div>
+                                                    <div class="inner-3-3">
+                                                        <div><img src="Foodimages/IMG_5892.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>20min</p></div>
+                                                    </div>
+                                                </div>
+                                                <div class="slide-inner-4">
+                                                    <div class="inner-4-1">
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>Hard</p></div>
+                                                    </div>
+                                                    <div class="inner-4-2">
+                                                        <div class="inner-4-3">
+                                                            <div><img src="Foodimages/IMG_5895.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                            <div><p>7,1K</p></div>
+                                                        </div>
+                                                        <div class="inner-4-4">
+                                                            <div><img src="Foodimages/IMG_5894.PNG" alt="" style="width: 16px; height: 16px;"></div>
+                                                            <div><p>156,1K</p></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menuitem menu-item-3">
+                                        <div class="normal-front">
+                                            <div class="normal-front-img img-3"></div>
+                                            <div class="normal-front-flex">
+                                                <div class="normal-1">
+                                                    <div><p>Vegetable salad</p></div>
+                                                    <div><p>New</p></div>
+                                                </div>
+                                                <div class="normal-2" onclick="showNum3()"><img src="Foodimages/dots.png" alt="" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="slide-front slf-3">
+                                            <div class="slide-wrapper slw-3">
+                                                <div class="slide-inner-1">
+                                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showSlide3()"></div>
+                                                    <div><p>Note :</p></div>
+                                                </div>
+                                                <div class="slide-inner-2">
+                                                    <div><p>From vegetables to vegetable salad, this high-protein vegetable salad formular / feed pure and healthy</p></div>
+                                                </div>
+                                                <div class="slide-inner-3">
+                                                    <div class="inner-3-1"><p>Salad</p></div>
+                                                    <div class="inner-3-2">
+                                                        <div><img src="Foodimages/IMG_5893.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>250Kcal</p></div>
+                                                    </div>
+                                                    <div class="inner-3-3">
+                                                        <div><img src="Foodimages/IMG_5892.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>15min</p></div>
+                                                    </div>
+                                                </div>
+                                                <div class="slide-inner-4">
+                                                    <div class="inner-4-1">
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>Easy</p></div>
+                                                    </div>
+                                                    <div class="inner-4-2">
+                                                        <div class="inner-4-3">
+                                                            <div><img src="Foodimages/IMG_5895.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                            <div><p>1,1K</p></div>
+                                                        </div>
+                                                        <div class="inner-4-4">
+                                                            <div><img src="Foodimages/IMG_5894.PNG" alt="" style="width: 16px; height: 16px;"></div>
+                                                            <div><p>156,1K</p></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menuitem menu-item-4">
+                                        <div class="normal-front">
+                                            <div class="normal-front-img img-4"></div>
+                                            <div class="normal-front-flex">
+                                                <div class="normal-1">
+                                                    <div><p>Vegetable salad</p></div>
+                                                    <div><p>New</p></div>
+                                                </div>
+                                                <div class="normal-2" onclick="showNum4()"><img src="Foodimages/dots.png" alt="" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="slide-front slf-4">
+                                            <div class="slide-wrapper slw-4">
+                                                <div class="slide-inner-1">
+                                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showSlide4()"></div>
+                                                    <div><p>Note :</p></div>
+                                                </div>
+                                                <div class="slide-inner-2">
+                                                    <div><p>From ordinary based vegetable salad to fruit base vegetable sald, this is on our top recommendation list.<p></div>
+                                                </div>
+                                                <div class="slide-inner-3">
+                                                    <div class="inner-3-1"><p>Fruit salad</p></div>
+                                                    <div class="inner-3-2">
+                                                        <div><img src="Foodimages/IMG_5893.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>220Kcal</p></div>
+                                                    </div>
+                                                    <div class="inner-3-3">
+                                                        <div><img src="Foodimages/IMG_5892.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>+1</p></div>
+                                                    </div>
+                                                </div>
+                                                <div class="slide-inner-4">
+                                                    <div class="inner-4-1">
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                    </div>
+                                                    <div class="inner-4-2">
+                                                        <div class="inner-4-3">
+                                                            <div><img src="Foodimages/IMG_5895.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                            <div><p>21,8K</p></div>
+                                                        </div>
+                                                        <div class="inner-4-4">
+                                                            <div><img src="Foodimages/IMG_5894.PNG" alt="" style="width: 16px; height: 16px;"></div>
+                                                            <div><p>156,1K</p></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menuitem menu-item-5">
+                                        <div class="normal-front">
+                                            <div class="normal-front-img img-5"></div>
+                                            <div class="normal-front-flex">
+                                                <div class="normal-1">
+                                                    <div><p>Meat sushi</p></div>
+                                                    <div><p>New</p></div>
+                                                </div>
+                                                <div class="normal-2" onclick="showNum5()"><img src="Foodimages/dots.png" alt="" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="slide-front slf-5">
+                                            <div class="slide-wrapper slw-5">
+                                                <div class="slide-inner-1">
+                                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showSlide5()"></div>
+                                                    <div><p>Note :</p></div>
+                                                </div>
+                                                <div class="slide-inner-2">
+                                                    <div><p>Try our special made meat sushi with 100% quality meet / beef, see us take sushi to another level</p></div>
+                                                </div>
+                                                <div class="slide-inner-3">
+                                                    <div class="inner-3-1"><p>Sushi</p></div>
+                                                    <div class="inner-3-2">
+                                                        <div><img src="Foodimages/IMG_5893.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>240Kcal</p></div>
+                                                    </div>
+                                                    <div class="inner-3-3">
+                                                        <div><img src="Foodimages/IMG_5892.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>15min</p></div>
+                                                    </div>
+                                                </div>
+                                                <div class="slide-inner-4">
+                                                    <div class="inner-4-1">
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>Easy</p></div>
+                                                    </div>
+                                                    <div class="inner-4-2">
+                                                        <div class="inner-4-3">
+                                                            <div><img src="Foodimages/IMG_5895.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                            <div><p>21,8K</p></div>
+                                                        </div>
+                                                        <div class="inner-4-4">
+                                                            <div><img src="Foodimages/IMG_5894.PNG" alt="" style="width: 16px; height: 16px;"></div>
+                                                            <div><p>156,1K</p></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="menuitem menu-item-6">
+                                        <div class="normal-front">
+                                            <div class="normal-front-img img-6"></div>
+                                            <div class="normal-front-flex">
+                                                <div class="normal-1">
+                                                    <div><p>Meat sushi</p></div>
+                                                    <div><p>New</p></div>
+                                                </div>
+                                                <div class="normal-2" onclick="showNum6()"><img src="Foodimages/dots.png" alt="" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="slide-front slf-6">
+                                           <div class="slide-wrapper slw-6">
+                                                <div class="slide-inner-1">
+                                                    <div><img src="Foodimages/99.jpg.png" alt="" onclick="showSlide6()"></div>
+                                                    <div><p>Note :</p></div>
+                                                </div>
+                                                <div class="slide-inner-2">
+                                                    <div><p>Taste our newly made and approved sushi, with better taste, more sweetened and also filled with beefs</p></div>
+                                                </div>
+                                                <div class="slide-inner-3">
+                                                    <div class="inner-3-1"><p>Meat sushi</p></div>
+                                                    <div class="inner-3-2">
+                                                        <div><img src="Foodimages/IMG_5893.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>250Kcal</p></div>
+                                                    </div>
+                                                    <div class="inner-3-3">
+                                                        <div><img src="Foodimages/IMG_5892.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>25min</p></div>
+                                                    </div>
+                                                </div>
+                                                <div class="slide-inner-4">
+                                                    <div class="inner-4-1">
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><img src="Foodimages/IMG_5875.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                        <div><p>Medium</p></div>
+                                                    </div>
+                                                    <div class="inner-4-2">
+                                                        <div class="inner-4-3">
+                                                            <div><img src="Foodimages/IMG_5895.PNG" alt="" style="width: 14px; height: 14px;"></div>
+                                                            <div><p>29,8K</p></div>
+                                                        </div>
+                                                        <div class="inner-4-4">
+                                                            <div><img src="Foodimages/IMG_5894.PNG" alt="" style="width: 16px; height: 16px;"></div>
+                                                            <div><p>166,1K</p></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-page btn-pages">
+                        <div class="order-box">
+                            <div class="order-head"><p>Order list :</p></div>
+                            <div class="order-neck">
+                                <div class="order-neck-1"><p>Item</p></div>
+                                <div class="order-neck-2">
+                                    <div><p>Qty</p></div>
+                                    <div><p>Price</p></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-1 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-1 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 first-name-1"></p></div>
+                                                <div>$<p class="name-2 first-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier1" onclick="multiplyNumber1()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-1">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-1"></p></div>
+                                    <div class="delete-item delete-item-1"><button onclick="cancileItem1()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-2 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-2 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 sec-name-1"></p></div>
+                                                <div>$<p class="name-2 sec-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier2" onclick="multiplyNumber2()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-2">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-2"></p></div>
+                                    <div class="delete-item delete-item-2"><button onclick="cancileItem2()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-3 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-3 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 third-name-1"></p></div>
+                                                <div>$<p class="name-2 third-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier3" onclick="multiplyNumber3()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-3">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-3"></p></div>
+                                    <div class="delete-item delete-item-3"><button onclick="cancileItem3()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-4 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-4 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 forth-name-1"></p></div>
+                                                <div>$<p class="name-2 forth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier4" onclick="multiplyNumber4()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-4">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-4"></p></div>
+                                    <div class="delete-item delete-item-4"><button onclick="cancileItem4()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-5 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-5 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 fifth-name-1"></p></div>
+                                                <div>$<p class="name-2 fifth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier5" onclick="multiplyNumber5()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-5">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-5"></p></div>
+                                    <div class="delete-item delete-item-5"><button onclick="cancileItem5()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-6 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-6 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 sixth-name-1"></p></div>
+                                                <div>$<p class="name-2 sixth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier6" onclick="multiplyNumber6()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-6">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-6"></p></div>
+                                    <div class="delete-item delete-item-6"><button onclick="cancileItem6()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-7 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-7 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 sevth-name-1"></p></div>
+                                                <div>$<p class="name-2 sevth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier7" onclick="multiplyNumber7()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-7">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-7"></p></div>
+                                    <div class="delete-item delete-item-7"><button onclick="cancileItem7()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-8 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-8 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 eigth-name-1"></p></div>
+                                                <div>$<p class="name-2 eigth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier8" onclick="multiplyNumber8()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-8">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-8"></p></div>
+                                    <div class="delete-item delete-item-8"><button onclick="cancileItem8()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-9 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-9 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 ninth-name-1"></p></div>
+                                                <div>$<p class="name-2 ninth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier9" onclick="multiplyNumber9()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-9">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-9"></p></div>
+                                    <div class="delete-item delete-item-9"><button onclick="cancileItem9()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-10 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-10 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 tenth-name-1"></p></div>
+                                                <div>$<p class="name-2 tenth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier10" onclick="multiplyNumber10()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-10">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-10"></p></div>
+                                    <div class="delete-item delete-item-10"><button onclick="cancileItem10()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-11 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-11 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 elenth-name-1"></p></div>
+                                                <div>$<p class="name-2 elenth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier11" onclick="multiplyNumber11()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-11">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-11"></p></div>
+                                    <div class="delete-item delete-item-11"><button onclick="cancileItem11()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                            <div class="item-holder-12 item-holders">
+                                <div class="inner-holder-1 inner-holder">
+                                    <div class="holder-1-text">
+                                        <div class="inside-text-1">
+                                            <div class="inside-img-12 inside-img"></div>
+                                            <div class="inside-name">
+                                                <div><p class="name-1 telenth-name-1"></p></div>
+                                                <div>$<p class="name-2 telenth-name-2"></p></div>
+                                            </div>
+                                        </div>
+                                        <div class="inside-quantity">
+                                            <div class="quantity-button quantity-2"><button class="multiplier12" onclick="multiplyNumber12()">+</button></div>
+                                            <div class="quantity-button quantity-3"><button class="qty-12">0</button></div>
+                                        </div>
+                                    </div>
+                                    <div class="comment-side">
+                                        <textarea name="textarea" id="comment" placeholder="Comment any additional item here :"></textarea>
+                                    </div>
+                                </div>
+                                <div class="inner-holder-2 inner-holder">
+                                    <div class="holder-2-text">$<p class="doller-12"></p></div>
+                                    <div class="delete-item delete-item-12"><button onclick="cancileItem12()"><img src="Foodimages/IMG_5909.PNG" alt="" style="width: 28px;"></button></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="spot-page btn-pages">
+                        <div class="spot-container">
+                            <div class="slide-container spotcontainer" onmouseover="showArrow()" onmouseout="removeArrow()">
+                                <div class="carousel-container">
+                                    <div class="slide slide-1"></div>
+                                    <div class="slide slide-2"></div>
+                                    <div class="slide slide-3"></div>
+                                    <div class="slide slide-4"></div>
+                                    <div class="slide slide-5"></div>
+                                    <div class="slide slide-6"></div>
+                                </div>
+                                <div class="slide-control">
+                                    <div><img src="Foodimages/101.jpg.png" alt="" id="slide-left"></div>
+                                    <div><img src="Foodimages/102.jpg.png" alt="" id="slide-right"></div>
+                                </div>
+                            </div>
+                            <div class="question-container spotcontainer" onmouseover="showArrow()" onmouseout="removeArrow()">
+                                <div class="question-box">
+                                    <div class="question-box-head">
+                                        <div><p>Frequently asked questions</p></div>
+                                        <div><p>These are the most commonly asked question about Foodies Eats.</p></div>
+                                        <div><p>cant find what you are looking for? Chat to our friendly team!</p></div>
+                                    </div>
+                                    <div class="question-box-body">
+                                        <div class="questions question-1">
+                                            <div class="questions-inner">
+                                                <div><p>What types of food do you offer?</p></div>
+                                                <div class="picker picker-1">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-1">
+                                                <div><p>We offer a variety of meals including local and continental dishes, snacks, drinks, and</p></div>
+                                                <div><p>special diet options like vegetables and gluten-free meals.</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="questions question-2">
+                                            <div class="questions-inner">
+                                                <div><p>How do i place an order?</p></div>
+                                                <div class="picker picker-2">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText2()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText2()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-2">
+                                                <div><p>You can place your order directly through our website by selecting your preferred items,</p></div>
+                                                <div><p>adding them to your cart, and checking out.</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="questions question-3">
+                                            <div class="questions-inner">
+                                                <div><p>Do you offer home delivery?</p></div>
+                                                <div class="picker picker-3">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText3()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText3()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-3">
+                                                <div><p>Yes, we do provide fast, safe and reliable home delivery services within our coverage area.</p></div>
+                                                <div><p>just enter your address at checkout to confirm availability</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="questions question-4">
+                                            <div class="questions-inner">
+                                                <div><p>What are your regular delivery hours?</p></div>
+                                                <div class="picker picker-4">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText4()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText4()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-4">
+                                                <div><p>We deliver from 9:00 AM to 9:00 PM, Monday to saturday. Orders placed outside these hours</p></div>
+                                                <div><p>will be processed the next day.</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="questions question-5">
+                                            <div class="questions-inner">
+                                                <div><p>Can i cancel or change my order after placing it?</p></div>
+                                                <div class="picker picker-5">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText5()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText5()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-5">
+                                                <div><p>Yes, you can cancel or modify your order within 10 minutes of you placing or ordering it.</p></div>
+                                                <div><p>After that, the order may already be in preparation.</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="questions question-6">
+                                            <div class="questions-inner">
+                                                <div><p>How can i contact customer support?</p></div>
+                                                <div class="picker picker-6">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText6()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText6()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-6">
+                                                <div><p>You can contact or reach us through our contact form, live chat on the website, or call our</p></div>
+                                                <div><p>support line at [07072870258]. we're available from 8 AM to 10 PM daily</p></div>
+                                            </div>
+                                        </div>
+                                        <div class="questions question-7">
+                                            <div class="questions-inner">
+                                                <div><p>How can i contact customer support?</p></div>
+                                                <div class="picker picker-7">
+                                                    <img src="Foodimages/98.jpg.png" alt="" onclick="showText7()">
+                                                    <img src="Foodimages/100.jpg.png" alt="" onclick="removeText7()">
+                                                </div>
+                                            </div>
+                                            <div class="ansholder ansholder-7">
+                                                <div><p>You can contact or reach us through our contact form, live chat on the website, or call our</p></div>
+                                                <div><p>support line at [07072870258]. we're available from 8 AM to 10 PM daily</p></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="show-question-cont"><img src="Foodimages/604.jpg.png" alt="" style="width: 66px; height: 66px;" onclick="showOtherSide()" onmouseover="showArrow()" onmouseout="removeArrow()"></div>
+                    </div>
+                    <div class="client-page btn-pages">
+                        <div><p>Order your dream food and be our number one first client:</p></div>
+                    </div>
+                    <div class="setup-page btn-pages">
+                        <div><p>Settings will be updated soon ( 404 )</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="body2-section2 b2-section">
+                <div class="shopping-list card">
+                    <div class="shopping-head">
+                        <div class="shopping-1">
+                            <div><img src="Foodimages/shopping.jpg.png" alt="" style="width: 24px; height: 24px;"></div>
+                            <div><p>Shopping list</p></div>
+                        </div>
+                        <div class="shopping-2" onclick="showAllItems()">
+                            <div class="text-changer">
+                                <p>Show all</p>
+                                <p>Show less</p>
+                            </div>
+                            <div><img src="Foodimages/right-arrow (1).png" alt="" style="width: 14px; height: 14px;"></div>
+                        </div>
+                    </div>
+                    <div class="shopping-body">
+                        <div class="items-box">
+                            <div class="items-flex1 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-1"></div>
+                                    <div class="items-img-1"><img src="Foodimages/doughtnut.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox1-name">Doughnut</p></div>
+                                </div>
+                                <div class="items-amount"><p>2 dozens</p></div>
+                            </div>
+                            <div class="items-flex2 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-2"></div>
+                                    <div class="items-img-2"><img src="Foodimages/burger.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox2-name">Burger</p></div>
+                                </div>
+                                <div class="items-amount"><p>1.5kg</p></div>
+                            </div>
+                            <div class="items-flex3 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-3"></div>
+                                    <div class="items-img-3"><img src="Foodimages/meatpie.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox3-name">Meat pie</p></div>
+                                </div>
+                                <div class="items-amount"><p>500gm</p></div>
+                            </div>
+                            <div class="items-flex4 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-4"></div>
+                                    <div class="items-img-4"><img src="Foodimages/steaks.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox4-name">Steaks</p></div>
+                                </div>
+                                <div class="items-amount"><p>100g</p></div>
+                            </div>
+                            <div class="items-flex5 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-5"></div>
+                                    <div class="items-img-5"><img src="Foodimages/hotdog.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox5-name">Hot dog</p></div>
+                                </div>
+                                <div class="items-amount"><p>10pc</p></div>
+                            </div>
+                            <div class="items-flex6 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-6"></div>
+                                    <div class="items-img-6"><img src="Foodimages/fishpie.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox6-name">Fish roll</p></div>
+                                </div>
+                                <div class="items-amount"><p>10g</p></div>
+                            </div>
+                            <div class="items-flex7 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-7"></div>
+                                    <div class="items-img-7"><img src="Foodimages/bread.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox7-name">Bread</p></div>
+                                </div>
+                                <div class="items-amount"><p>4pc</p></div>
+                            </div>
+                            <div class="items-flex8 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-8"></div>
+                                    <div class="items-img-8"><img src="Foodimages/egg.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox8-name">Eggs</p></div>
+                                </div>
+                                <div class="items-amount"><p>3 dozens</p></div>
+                            </div>
+                            <div class="items-flex9 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-9"></div>
+                                    <div class="items-img-9"><img src="Foodimages/chocolate.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox9-name">Chocolate</p></div>
+                                </div>
+                                <div class="items-amount"><p>2 pc</p></div>
+                            </div>
+                            <div class="items-flex10 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-10"></div>
+                                    <div class="items-img-10"><img src="Foodimages/cheese.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox10-name">Cheese</p></div>
+                                </div>
+                                <div class="items-amount"><p>500gm</p></div>
+                            </div>
+                            <div class="items-flex11 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-11"></div>
+                                    <div class="items-img-11"><img src="Foodimages/potato.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox11-name">Potatoes</p></div>
+                                </div>
+                                <div class="items-amount"><p>3kg</p></div>
+                            </div>
+                            <div class="items-flex12 items-all">
+                                <div class="items-1">
+                                    <div><input type="checkbox" id="checkbox-12"></div>
+                                    <div class="items-img-12"><img src="Foodimages/milk.jpg.JPG" alt="" style="width: 26px; height: 20px;"></div>
+                                    <div><p class="checkbox12-name">Milk</p></div>
+                                </div>
+                                <div class="items-amount"><p>5ltr</p></div>
+                            </div>
+                        </div>
+                        <div class="items-btn">
+                            <button>Shop now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="image-section card">
+                    <div class="image-section-head">
+                        <div><p>Offers for you</p></div>
+                        <div><p>Personalized deals for you! Discover exclusive</p></div>
+                        <div><p>discounts and culinary delights.</p></div>
+                    </div>
+                    <div class="image-section-slide-images">
+                        <div class="image-section-box">
+                            <div class="slider slider-1"></div>
+                            <div class="slider slider-2"></div>
+                            <div class="slider slider-3"></div>
+                            <div class="slider slider-4"></div>
+                            <div class="slider slider-5"></div>
+                            <div class="slider slider-6"></div>
+                            <div class="slider slider-7"></div>
+                        </div>
+                        <div class="slider-control">
+                            <div><img src="Foodimages/56.png" alt="" id="arrow-right"></div>
+                            <div><img src="Foodimages/57.png" alt="" id="arrow-left"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="home.js" defer></script>
+</body>
+</html>
